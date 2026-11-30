@@ -1,0 +1,19 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1",
+	"FriendlyName": "JA Rend2 OBJ Exporter",
+	"Description": "Exports StaticMesh assets to OBJ with material slots, baking Diffuse/Normal/RMO/Emissive/Height textures for Jedi Academy Rend2 shaders.",
+	"Category": "Exporters",
+	"CreatedBy": "Chloe",
+	"CanContainContent": false,
+	"IsBetaVersion": true,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "JAObjExporter",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	]
+}
